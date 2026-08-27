@@ -8,4 +8,5 @@
 - [Inventory](Inventory)
 - [Devices](Devices)
 - [Account & Preferences](Account-and-Preferences)
+- [Tenant Administration](Tenant-Administration)
 - [FAQ](FAQ)
